@@ -1,0 +1,21 @@
+project:
+  random_state: 42
+  test_size: 0.25
+  target_col: food_name
+  id_cols: []
+  features:
+    - calories
+    - protein_g
+    - carbs_g
+    - fat_g
+    - sugar_g
+    - fiber_g
+    - sodium_mg
+paths:
+  raw_data: data/sample_foods.csv
+  processed_train: data/processed_train.csv
+  processed_test: data/processed_test.csv
+  label_encoder: models/label_encoder.joblib
+  best_model: models/best_model.joblib
+  metrics_report: reports/metrics.json
+  confusion_matrix_img: reports/confusion_matrix.png
